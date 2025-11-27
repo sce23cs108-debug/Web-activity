@@ -1,0 +1,35 @@
+/* style.css - simple clean styles for the registration demo */
+:root{
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --accent:#2b7be4;
+  --muted:#666;
+  --radius:8px;
+}
+*{box-sizing:border-box;font-family:Segoe UI, Roboto, Arial, sans-serif}
+body{margin:0;background:var(--bg);color:#111}
+.container{max-width:760px;margin:32px auto;padding:24px}
+h1{margin:0 0 18px;font-size:1.6rem;color:var(--accent)}
+form{background:var(--card);padding:18px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(20,30,50,0.08)}
+.row{display:flex;flex-direction:column;margin-bottom:12px}
+label{font-weight:600;margin-bottom:6px}
+input,select,textarea{padding:10px;border:1px solid #dce4f2;border-radius:6px;font-size:0.95rem}
+.buttons{display:flex;gap:10px;align-items:center}
+button{background:var(--accent);color:#fff;border:none;padding:10px 14px;border-radius:6px;cursor:pointer}
+button:disabled{opacity:0.6;cursor:not-allowed}
+button[type=reset]{background:#f0f0f0;color:#222}
+.note{margin-top:10px;color:var(--muted);font-size:0.9rem}
+.lead{margin:6px 0 16px;color:var(--muted)}
+.card{background:var(--card);padding:14px;border-radius:6px;border:1px solid #eef3fb}
+.card-title{margin:0 0 10px}
+dl{display:grid;grid-template-columns:160px 1fr;gap:8px 16px}
+dt{font-weight:700;color:#333}
+dd{margin:0;color:#222}
+.result form{display:none}
+.error{color:#b00020}
+a.btn{display:inline-block;background:#eee;padding:8px 12px;border-radius:6px;text-decoration:none;color:#222}
+
+@media (max-width:600px){
+  dl{grid-template-columns:1fr}
+  .container{padding:12px}
+}
